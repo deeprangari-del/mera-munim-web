@@ -5,31 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mera Munim: Khata Ledger</title>
   <style>
-    body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 24px; color: #222; }
+    body { font-family: Arial, sans-serif; line-height: 1.7; max-width: 820px; margin: 0 auto; padding: 24px; color: #222; background: #fff; }
     h1, h2 { color: #1b5e20; }
-    .box { background: #f4f7f4; padding: 16px; border-radius: 8px; margin: 16px 0; }
+    .box { background: #f4f7f4; padding: 18px; border-radius: 8px; margin: 18px 0; border-left: 4px solid #1b5e20; }
+    .privacy-btn { display: inline-block; background: #1b5e20; color: #fff; padding: 10px 18px; text-decoration: none; border-radius: 6px; font-weight: bold; margin-top: 8px; }
+    .privacy-btn:hover { background: #144a18; }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #e0e0e0; font-size: 0.92em; color: #555; }
   </style>
 </head>
 <body>
   <h1>Mera Munim: Khata Ledger</h1>
-  <p>Mera Munim is a simple, secure, offline-first personal bookkeeping and khata ledger app designed for individuals, shopkeepers, and small business owners in India.</p>
+  <p><strong>Mera Munim</strong> is a simple, secure, offline-first personal bookkeeping and khata ledger Android application designed for individuals, shopkeepers, and small business owners in India. All core financial records stay privately on your device without requiring an internet connection.</p>
 
   <div class="box">
     <h2>Key Features</h2>
     <ul>
-      <li>Offline party-wise ledger for borrowers and loans</li>
-      <li>Built-in interest calculator and payment tracking</li>
-      <li>One-tap PDF ledger statements</li>
-      <li>Optional Google Drive backup and restore (AppData)</li>
+      <li><strong>Offline Party-Wise Ledger:</strong> Easily record and track borrowers, lenders, loans, and repayments locally on your device.</li>
+      <li><strong>Interest Calculator:</strong> Built-in simple and compound interest calculation with payment history tracking.</li>
+      <li><strong>PDF Ledger Statements:</strong> Generate and share clear, one-tap PDF account statements anytime.</li>
+      <li><strong>Optional Cloud Backup &amp; Restore:</strong> Safely back up and restore your ledger using your own personal Google Drive account.</li>
     </ul>
   </div>
 
-  <h2 id="privacy">Privacy Policy</h2>
-  <p><strong>Effective Date:</strong> December 2026</p>
-  <p>Mera Munim stores your financial records locally on your device using offline storage. We do not sell, share, or upload your personal data to any external developer servers.</p>
-  <p>If you choose to use the optional Google Drive backup feature, the app requests Google Sign-In and access only to your own Google Drive app data folder to save and restore your backup file (<code>mera_munim_backup.json</code>).</p>
+  <div class="box">
+    <h2>How We Use Your Google Data</h2>
+    <p>Mera Munim works completely offline by default. We only request Google Sign-In and access to your personal Google Drive <code>appDataFolder</code> if you explicitly choose to enable the optional backup and restore feature.</p>
+    <ul>
+      <li>Your data is used <strong>solely</strong> to save and restore your private backup file (<code>mera_munim_backup.json</code>) in your own Google Drive.</li>
+      <li>Mera Munim cannot view, edit, or delete any other files, photos, or documents in your Google Drive.</li>
+      <li>We do not sell, share, or upload your personal or financial data to any external developer servers.</li>
+    </ul>
+  </div>
+
+  <h2>Privacy Policy</h2>
+  <p>To learn more about how we collect, use, store, and protect your data—including how to delete your data or revoke access—please read our full Privacy Policy:</p>
+  <p><a class="privacy-btn" href="https://deeprangari-del.github.io/mera-munim-web/privacy.html">Read our Privacy Policy</a></p>
 
   <h2>Contact Us</h2>
-  <p>For support or privacy-related questions, contact: <a href="mailto:deep.rangarri@gmail.com">deep.rangarri@gmail.com</a></p>
+  <p>If you have any questions about the app, support requests, or privacy concerns, please contact us at: <a href="mailto:deep.rangarri@gmail.com">deep.rangarri@gmail.com</a></p>
+
+  <footer>
+    <p>&copy; 2026 Mera Munim: Khata Ledger (<code>com.meramunim.ledger</code>) | <a href="https://deeprangari-del.github.io/mera-munim-web/privacy.html">Privacy Policy</a></p>
+  </footer>
 </body>
 </html>
